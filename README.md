@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./profile-in-orbit.gif" alt="Francesco Zambetta’s profile picture surrounded by the words Determination Personal growth Professionalism" width="720">
+  <img src="./profile-in-orbit-values.gif" alt="Determination · Personal Growth · Professionalism" width="720">
 </p>
 
 <h1 align="center">
