@@ -34,7 +34,8 @@ Determination, personal growth, and professionalism are the three values that gu
 <h2 align="center"> My Projects in Orbit </h2>
 
 <p align="center">
-*I learn by building websites, and these projects show how my skills have grown along the way.*</p>
+  <em>I learn by building websites, and these projects show how my skills have grown along the way.</em>
+</p>
 
 
 <p align="center">
