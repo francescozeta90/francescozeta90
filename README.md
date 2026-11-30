@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="./welcome-to-my-space.gif" alt="Welcome to my space">
+</p>
+
+
 <h1 align="center">Hi, I'm Francesco Zambetta ⭐</h1>
 
 *I'm an aspiring web developer. I've built my own portfolio and worked on WordPress websites during an internship. I'm looking for a junior web developer role.*
