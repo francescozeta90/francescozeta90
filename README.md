@@ -11,13 +11,17 @@
 
 <p align="center">✨ &nbsp; ⭐ &nbsp; ✨</p>
 
-<h2 align="center"> My Mission</h2>
+<h2 align="center">
+  <img src="./my-mission.png" alt="My Mission" width="600">
+</h2>
 
 *Determination, personal growth, and professionalism are the three values that guide my work. I see projects through, learn from feedback, and take responsibility for my work.*
 
 <p align="center">✨ &nbsp; ⭐ &nbsp; ✨</p>
 
-<h2 align="center">Mission Toolkit</h2>
+<h2 align="center">
+  <img src="./mission-toolkit.png" alt="Mission Toolkit" width="600">
+</h2>
 
 <p align="center">
   <em>The technologies I'm exploring and working with.</em>
@@ -33,7 +37,9 @@
 
 <p align="center">✨ &nbsp; ⭐ &nbsp; ✨</p>
 
-<h2 align="center"> My Projects in Orbit </h2>
+<h2 align="center">
+  <img src="./projects-in-orbit.png" alt="My Projects in Orbit" width="600">
+</h2>
 
 <p align="center">
   <em>I learn by building websites, and these projects show how my skills have grown along the way.</em>
