@@ -2,6 +2,10 @@
   <img src="./welcome-to-my-space.gif" alt="Welcome to my space">
 </p>
 
+<p align="center">
+  <img src="./profile-in-orbit.gif" alt="Francesco Zambetta’s profile picture surrounded by the words Determination, personal growth, and professionalism" width="720">
+</p>
+
 <h1 align="center">
   <img src="./francesco-zambetta-title.png" alt="Hi, I'm Francesco Zambetta ⭐" width="760">
 </h1>
