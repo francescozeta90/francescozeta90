@@ -1,27 +1,49 @@
-# Hi, I'm Francesco  ⭐
+<h1 align="center">Hi, I'm Francesco Zambetta ⭐</h1>
 
 *I'm an aspiring web developer. I've built my own portfolio and worked on WordPress websites during an internship. I'm looking for a junior web developer role.*
 
-1 - A little about me
+<p align="center">✨ &nbsp; ⭐ &nbsp; ✨</p>
 
-*Determination, personal growth, and professionalism are the three values that guide my work.*
+<h2 align="center"> My Mission</h2>
+
+Determination, personal growth, and professionalism are the three values that guide my work. I see projects through, learn from feedback, and take responsibility for my work.
+
+<p align="center">✨ &nbsp; ⭐ &nbsp; ✨</p>
+
+<h2 align="center">Mission Toolkit</h2>
+
+<p align="center">
+  <em>The technologies I'm exploring and working with.</em>
+</p>
+
+<p align="center">
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-9A3412?style=for-the-badge&amp;logo=html5&amp;logoColor=FDBA74">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1E40AF?style=for-the-badge&amp;logo=css&amp;logoColor=93C5FD">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-713F12?style=for-the-badge&amp;logo=javascript&amp;logoColor=FDE047">
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-5B21B6?style=for-the-badge&amp;logo=php&amp;logoColor=C4B5FD">
+  <img alt="WordPress" src="https://img.shields.io/badge/WordPress-115E59?style=for-the-badge&amp;logo=wordpress&amp;logoColor=5EEAD4">
+</p>
+
+<p align="center">✨ &nbsp; ⭐ &nbsp; ✨</p>
+
+<h2 align="center"> My Projects in Orbit </h2>
+
+<p align="center">
+*I learn by building websites, and these projects show how my skills have grown along the way.*</p>
 
 
+<p align="center">
+  <a href="https://frankvision.altervista.org/">
+    <img alt="View Portfolio" src="https://img.shields.io/badge/View%20Portfolio-1E40AF?style=for-the-badge">
+  </a>
+  <a href="https://github.com/francescozeta90?tab=repositories">
+    <img alt="My Works" src="https://img.shields.io/badge/My%20Work-713F12?style=for-the-badge&amp;logo=github&amp;logoColor=white">
+  </a>
+</p>
 
 
+<p align="center">✨ &nbsp; ⭐ &nbsp; ✨</p>
 
-
-<!--
-**francescozeta90/francescozeta90** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="./van-gogh-stars.gif" alt="For my part I know nothing with any certainty, but the sight of the stars makes me dream. — Vincent Van Gogh">
+</p>
