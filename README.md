@@ -52,10 +52,10 @@
 
 <p align="center">
   <a href="https://frankvision.altervista.org/">
-    <img alt="View Portfolio" src="https://img.shields.io/badge/View%20Portfolio-1E40AF?style=for-the-badge">
+    <img src="./view-portfolio-fz.png" alt="View Portfolio" width="152" height="28">
   </a>
   <a href="https://github.com/francescozeta90?tab=repositories">
-    <img alt="My Works" src="https://img.shields.io/badge/My%20Work-713F12?style=for-the-badge&amp;logo=github&amp;logoColor=white">
+    <img src="https://img.shields.io/badge/My%20Work-713F12?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="My Works">
   </a>
 </p>
 
