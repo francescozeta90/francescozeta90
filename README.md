@@ -13,7 +13,7 @@
 
 <h2 align="center"> My Mission</h2>
 
-Determination, personal growth, and professionalism are the three values that guide my work. I see projects through, learn from feedback, and take responsibility for my work.
+*Determination, personal growth, and professionalism are the three values that guide my work. I see projects through, learn from feedback, and take responsibility for my work.*
 
 <p align="center">✨ &nbsp; ⭐ &nbsp; ✨</p>
 
